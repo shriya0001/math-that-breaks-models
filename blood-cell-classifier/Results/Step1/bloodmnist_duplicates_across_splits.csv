@@ -1,0 +1,4 @@
+splits,images_in_both
+train & val,3
+train & test,5
+val & test,1

@@ -1,0 +1,12 @@
+# The dataset is downloaded from Zenodo, not committed (156 MB, over GitHub's 100 MB limit)
+Data/
+Processed_data/
+*.npz
+# Trained models
+Model/
+*.pt
+*.pkl
+# System and notebook clutter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/

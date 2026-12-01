@@ -1,0 +1,5 @@
+check,value
+images removed in cleaning,17
+train / val / test images,10923 / 2731 / 3421
+base-rate loss (cross-entropy),2.003
+naive Bayes validation accuracy,0.74

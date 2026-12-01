@@ -1,0 +1,5 @@
+# Run on Google Colab (2026 runtime). Versions not pinned: Colab's defaults.
+numpy
+pandas
+matplotlib
+scikit-learn
